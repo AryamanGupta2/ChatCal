@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\chira\\Downloads\\ChatCalcMvc\\ChatCalcMvc\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\chira\\Downloads\\ChatCalcMvc\\ChatCalcMvc\\wwwroot\\js\\chat.js",
+      "PackagePath": "staticwebassets\\js\\chat.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ChatCalcMvc.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.ChatCalcMvc.props",
+      "PackagePath": "build\\ChatCalcMvc.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.ChatCalcMvc.props",
+      "PackagePath": "buildMultiTargeting\\ChatCalcMvc.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.ChatCalcMvc.props",
+      "PackagePath": "buildTransitive\\ChatCalcMvc.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

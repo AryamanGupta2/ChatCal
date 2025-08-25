@@ -1,0 +1,16 @@
+@{
+    ViewData["Title"] = "Login";
+}
+<div class="login-container">
+    <h2>Login</h2>
+    @if (ViewBag.Error != null) { <div class="error">@ViewBag.Error</div> }
+    <form method="post" action="/Account/Login">
+        @Html.AntiForgeryToken()
+        <label>Username</label>
+        <input name="Username" autocomplete="username" required />
+        <label>Password</label>
+        <input name="Password" type="password" autocomplete="current-password" required />
+        <button type="submit" class="btn">Sign in</button>
+        <p class="hint">Demo credentials: <code>demo / Pass@1234</code></p>
+    </form>
+</div>
